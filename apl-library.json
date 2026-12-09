@@ -1,20 +1,20 @@
 {
-  "name": "pyserial_labgrid",
-  "package": "pyserial-labgrid",
-  "version": "1.0.0",
-  "title": "مكتبة pyserial_labgrid — مكتبة serial للغة APL للغة APL",
-  "description": "مكتبة serial للغة APL. كلمات عربية للغة APL تلف حزمة serial.",
-  "entry": "pyserial_labgrid_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyserial-labgrid"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyserial_labgrid"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyserial_labgrid"
+ "name": "pyserial_labgrid",
+ "package": "pyserial-labgrid",
+ "version": "1.0.0",
+ "title": "مكتبة pyserial_labgrid للغة APL",
+ "description": "مكتبة serial للغة APL. كلمات عربية للغة APL تلف حزمة serial.",
+ "entry": "pyserial_labgrid_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyserial-labgrid"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyserial_labgrid"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyserial_labgrid"
 }
