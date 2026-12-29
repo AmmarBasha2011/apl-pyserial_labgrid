@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة pyserial_labgrid للغة APL
 
 مكتبة serial للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `serial`.
